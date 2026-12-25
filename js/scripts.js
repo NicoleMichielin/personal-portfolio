@@ -1,3 +1,4 @@
+const OWNER_NAME = 'Nicole Michielin';
 const DESKTOP_QUERY = window.matchMedia('(width >= 1024px)');
 const MAX_MESSAGE_LENGTH = 300;
 
@@ -44,6 +45,12 @@ function setBackground(element, imagePath) {
     element.style.backgroundPosition = 'center';
     element.style.backgroundSize = 'cover';
     element.style.backgroundRepeat = 'no-repeat';
+}
+
+/* ---------- Header ---------- */
+
+function renderHeader() {
+    document.querySelector('header h1').textContent = OWNER_NAME;
 }
 
 /* ---------- About Me ---------- */
@@ -203,6 +210,7 @@ async function loadProjects() {
 }
 
 addListeners();
+renderHeader();
 updateCharacterCount();
 loadAboutMe();
 loadProjects();
